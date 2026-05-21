@@ -1,0 +1,7 @@
+{
+  "name": "Particle Christmas Tree AR",
+  "description": "An interactive 3D particle Christmas tree with a spiral photo wall, controlled by hand gestures using WebAR technology.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
